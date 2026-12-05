@@ -308,7 +308,9 @@ body {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 1.25rem;
+}
+.menu {
+  flex-wrap: wrap;
 }
 .menu__logo {
   position: relative;
@@ -690,6 +692,18 @@ body {
   }
   .contact__runes span:nth-child(2n) {
     display: none;
+  }
+}@media (width <= 20em){
+  .menu {
+    gap: 0.625rem;
+  }
+}@media (width > 20em) and (width <= 71.875em){
+  .menu {
+    gap: clamp( 0.625rem , 0.38403614458125rem  +  1.2048192771vw , 1.25rem );
+  }
+}@media (width > 71.875em){
+  .menu {
+    gap: 1.25rem;
   }
 }@media (prefers-reduced-motion: reduce){
   .contact__runes span {

@@ -1,0 +1,459 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<!-- <link rel="shortcut icon" href="@img/favicon.ico"> -->
+		<link rel="icon" type="image/png" href="./assets/img/favicon-96x96.png" sizes="96x96">
+		<link rel="icon" type="image/svg+xml" href="./assets/img/favicon.ico">
+		<link rel="shortcut icon" href="./assets/img/favicon.ico">
+		<link rel="apple-touch-icon" sizes="180x180" href="./assets/img/apple-touch-icon.png">
+		<title>Blogpage</title>
+		<script type="module" crossorigin="" src="./js/main.min.js?v=1796480665965"></script>
+		<link rel="stylesheet" crossorigin="" href="./css/main.min.css?v=1796480665965">
+		<link rel="stylesheet" crossorigin="" href="./css/blogpage.min.css?v=1796480665965">
+	</head>
+	<body>
+		<div class="wrapper">
+			<header data-fls-header="" class="header">
+				<div class="header__container">
+					<div class="header__menu menu">
+						<a href="index.html" class="menu__logo">
+							<img src="./assets/img/logo.svg" alt="logo">
+							<span>pro.runes</span>
+						</a>
+						<nav class="menu__body">
+							<ul class="menu__list">
+								<li class="menu__item">
+									<a href="index.html" class="menu__link">Головна</a>
+								</li>
+								<li class="menu__item">
+									<a href="#" data-fls-scrollto="#about" class="menu__link">Про мене</a>
+								</li>
+								<li class="menu__item">
+									<a href="#" data-fls-scrollto="#tools" class="menu__link">Практики</a>
+								</li>
+								<li class="menu__item">
+									<a href="#" data-fls-scrollto="#programs" class="menu__link">Взаємодія</a>
+								</li>
+								<li class="menu__item">
+									<a href="runesgames.html" class="menu__link">Quiz</a>
+								</li>
+								<li class="menu__item">
+									<a href="#" data-fls-scrollto="#faq" class="menu__link">FAQ</a>
+								</li>
+								<li class="menu__item">
+									<a href="blogpage.html" class="menu__link">Блог</a>
+								</li>
+								<li class="menu__item">
+									<a href="#" data-fls-scrollto="#contacts" class="menu__link menu__link--contact">Контакти</a>
+								</li>
+							</ul>
+						</nav>
+						<button type="button" data-fls-menu="" class="menu__icon icon-menu">
+							<span></span>
+						</button>
+					</div>
+					<!--
+<fetch url="@components/layout/menu/menu.json">
+<each loop='item in response'>
+</each>
+</fetch>
+-->
+				</div>
+			</header>
+			<main class="page page--blogpage">
+				<!-- ================= БЛОГ ================= -->
+				<section class="blog">
+					<div class="blog__container">
+						<div class="section-head">
+							<div class="section-label section-label--center">Блог</div>
+							<h1 class="section-title section-title--center">
+								Знання
+								<em>півночі</em>
+							</h1>
+							<span class="section-divider" aria-hidden="true"></span>
+							<p class="section-sub">Статті про руни, свята колеса року та практики північної традиції.</p>
+						</div>
+						<div class="blog__grid">
+							<article data-fls-blogcard="" class="blog-card">
+								<a class="blog-card__link" href="wheelofyear.html">
+									<div class="blog-card__media">
+										<picture>
+											<source media="(max-width: 600px)" srcset="./assets/img/blog/wheelOfYears/wheel-of-year-600.webp" type="image/webp">
+											<img class="blog-card__img" alt="Колесо року: вісім свят, що тримають ритм року" loading="lazy" src="./assets/img/blog/wheelOfYears/wheel-of-year.webp">
+										</picture>
+									</div>
+									<div class="blog-card__body">
+										<div class="blog-card__meta">
+											<time>05 грудня 2026</time>
+											<span>·</span>
+											<span>8 хв читання</span>
+										</div>
+										<h3 class="blog-card__title">Колесо року: вісім свят, що тримають ритм року</h3>
+										<p class="blog-card__text">Що таке колесо року, звідки воно взялося і що в ньому справді північне.</p>
+										<span class="blog-card__tag">Колесо року</span>
+									</div>
+								</a>
+							</article>
+							<article data-fls-blogcard="" class="blog-card">
+								<a class="blog-card__link" href="blogyule.html">
+									<div class="blog-card__media">
+										<picture>
+											<source media="(max-width: 600px)" srcset="./assets/img/blog/wheelOfYears/yule-600.webp" type="image/webp">
+											<img class="blog-card__img" alt="Йоль: найдовша ніч і повернення сонця" loading="lazy" src="./assets/img/blog/wheelOfYears/yule.webp">
+										</picture>
+									</div>
+									<div class="blog-card__body">
+										<div class="blog-card__meta">
+											<time>05 грудня 2026</time>
+											<span>·</span>
+											<span>6 хв читання</span>
+										</div>
+										<h3 class="blog-card__title">Йоль: найдовша ніч і повернення сонця</h3>
+										<p class="blog-card__text">Зимове сонцестояння — головне свято півночі. Традиції, символи і ритуал.</p>
+										<span class="blog-card__tag">Колесо року</span>
+									</div>
+								</a>
+							</article>
+							<article data-fls-blogcard="" class="blog-card">
+								<a class="blog-card__link" href="blogimbolc.html">
+									<div class="blog-card__media">
+										<picture>
+											<source media="(max-width: 600px)" srcset="./assets/img/blog/wheelOfYears/imbolc-600.webp" type="image/webp">
+											<img class="blog-card__img" alt="Імболк: перше пробудження землі" loading="lazy" src="./assets/img/blog/wheelOfYears/imbolc.webp">
+										</picture>
+									</div>
+									<div class="blog-card__body">
+										<div class="blog-card__meta">
+											<time>05 грудня 2026</time>
+											<span>·</span>
+											<span>5 хв читання</span>
+										</div>
+										<h3 class="blog-card__title">Імболк: перше пробудження землі</h3>
+										<p class="blog-card__text">Свято очищення й нових намірів, коли зима ще тримає, але світла вже більше.</p>
+										<span class="blog-card__tag">Колесо року</span>
+									</div>
+								</a>
+							</article>
+							<article data-fls-blogcard="" class="blog-card">
+								<a class="blog-card__link" href="blogostara.html">
+									<div class="blog-card__media">
+										<picture>
+											<source media="(max-width: 600px)" srcset="./assets/img/blog/wheelOfYears/ostara-600.webp" type="image/webp">
+											<img class="blog-card__img" alt="Остара: рівновага дня і ночі" loading="lazy" src="./assets/img/blog/wheelOfYears/ostara.webp">
+										</picture>
+									</div>
+									<div class="blog-card__body">
+										<div class="blog-card__meta">
+											<time>05 грудня 2026</time>
+											<span>·</span>
+											<span>5 хв читання</span>
+										</div>
+										<h3 class="blog-card__title">Остара: рівновага дня і ночі</h3>
+										<p class="blog-card__text">Весняне рівнодення — час сіяти задуми і відкривати нові шляхи.</p>
+										<span class="blog-card__tag">Колесо року</span>
+									</div>
+								</a>
+							</article>
+							<article data-fls-blogcard="" class="blog-card">
+								<a class="blog-card__link" href="blogbeltane.html">
+									<div class="blog-card__media">
+										<picture>
+											<source media="(max-width: 600px)" srcset="./assets/img/blog/wheelOfYears/beltane-600.webp" type="image/webp">
+											<img class="blog-card__img" alt="Бельтайн: вогонь, родючість і життя" loading="lazy" src="./assets/img/blog/wheelOfYears/beltane.webp">
+										</picture>
+									</div>
+									<div class="blog-card__body">
+										<div class="blog-card__meta">
+											<time>05 грудня 2026</time>
+											<span>·</span>
+											<span>5 хв читання</span>
+										</div>
+										<h3 class="blog-card__title">Бельтайн: вогонь, родючість і життя</h3>
+										<p class="blog-card__text">Свято розквіту, сили та союзів — коли природа в повному русі.</p>
+										<span class="blog-card__tag">Колесо року</span>
+									</div>
+								</a>
+							</article>
+							<article data-fls-blogcard="" class="blog-card">
+								<a class="blog-card__link" href="bloglitha.html">
+									<div class="blog-card__media">
+										<picture>
+											<source media="(max-width: 600px)" srcset="./assets/img/blog/wheelOfYears/litha-600.webp" type="image/webp">
+											<img class="blog-card__img" alt="Літа: сонце в зеніті" loading="lazy" src="./assets/img/blog/wheelOfYears/litha.webp">
+										</picture>
+									</div>
+									<div class="blog-card__body">
+										<div class="blog-card__meta">
+											<time>05 грудня 2026</time>
+											<span>·</span>
+											<span>5 хв читання</span>
+										</div>
+										<h3 class="blog-card__title">Літа: сонце в зеніті</h3>
+										<p class="blog-card__text">Літнє сонцестояння — найдовший день і пік сили року.</p>
+										<span class="blog-card__tag">Колесо року</span>
+									</div>
+								</a>
+							</article>
+							<article data-fls-blogcard="" class="blog-card">
+								<a class="blog-card__link" href="bloglammas.html">
+									<div class="blog-card__media">
+										<picture>
+											<source media="(max-width: 600px)" srcset="./assets/img/blog/wheelOfYears/lammas-600.webp" type="image/webp">
+											<img class="blog-card__img" alt="Ламмас: перший хліб нового врожаю" loading="lazy" src="./assets/img/blog/wheelOfYears/lammas.webp">
+										</picture>
+									</div>
+									<div class="blog-card__body">
+										<div class="blog-card__meta">
+											<time>05 грудня 2026</time>
+											<span>·</span>
+											<span>5 хв читання</span>
+										</div>
+										<h3 class="blog-card__title">Ламмас: перший хліб нового врожаю</h3>
+										<p class="blog-card__text">Свято першого збору — час дякувати за плоди праці й підбивати перші підсумки.</p>
+										<span class="blog-card__tag">Колесо року</span>
+									</div>
+								</a>
+							</article>
+							<article data-fls-blogcard="" class="blog-card">
+								<a class="blog-card__link" href="blogmabon.html">
+									<div class="blog-card__media">
+										<picture>
+											<source media="(max-width: 600px)" srcset="./assets/img/blog/wheelOfYears/mabon-600.webp" type="image/webp">
+											<img class="blog-card__img" alt="Мабон: друга рівновага року" loading="lazy" src="./assets/img/blog/wheelOfYears/mabon.webp">
+										</picture>
+									</div>
+									<div class="blog-card__body">
+										<div class="blog-card__meta">
+											<time>05 грудня 2026</time>
+											<span>·</span>
+											<span>5 хв читання</span>
+										</div>
+										<h3 class="blog-card__title">Мабон: друга рівновага року</h3>
+										<p class="blog-card__text">
+											Осіннє рівнодення — свято вдячності, повних засіків і підготовки до темної половини року.
+										</p>
+										<span class="blog-card__tag">Колесо року</span>
+									</div>
+								</a>
+							</article>
+							<article data-fls-blogcard="" class="blog-card">
+								<a class="blog-card__link" href="blogsamhain.html">
+									<div class="blog-card__media">
+										<picture>
+											<source media="(max-width: 600px)" srcset="./assets/img/blog/wheelOfYears/samhain-600.webp" type="image/webp">
+											<img class="blog-card__img" alt="Самайн: межа між світами" loading="lazy" src="./assets/img/blog/wheelOfYears/samhain.webp">
+										</picture>
+									</div>
+									<div class="blog-card__body">
+										<div class="blog-card__meta">
+											<time>05 грудня 2026</time>
+											<span>·</span>
+											<span>5 хв читання</span>
+										</div>
+										<h3 class="blog-card__title">Самайн: межа між світами</h3>
+										<p class="blog-card__text">
+											Час шанування предків, коли завіса між світами стає найтоншою, а рік завершує свій цикл.
+										</p>
+										<span class="blog-card__tag">Колесо року</span>
+									</div>
+								</a>
+							</article>
+						</div>
+					</div>
+				</section>
+				<!--
+<section class="blog">
+<div class="blog__container">
+<div class="section-head">
+<div class="section-label section-label--center">Блог</div>
+<h1 class="section-title section-title--center">Знання <em>півночі</em></h1>
+<span class="section-divider" aria-hidden="true"></span>
+<p class="section-sub">Статті про руни, свята колеса року та практики північної традиції.</p>
+</div>
+<div class="blog__grid">
+<article class="blog-card">
+<a class="blog-card__link" href="blog/wheel-of-year.html">
+<div class="blog-card__media">
+<img class="blog-card__img" src="@img/blog/wheelOfYears/wheel-of-year.jpg" alt="Колесо року: вісім свят" loading="lazy" />
+</div>
+<div class="blog-card__body">
+<div class="blog-card__meta"><time>05 грудня 2026</time><span>·</span><span>8 хв читання</span></div>
+<h2 class="blog-card__title">Колесо року: вісім свят, що тримають ритм року</h2>
+<p class="blog-card__text">Що таке колесо року, звідки воно взялося і що в ньому справді північне.</p>
+<span class="blog-card__tag">Колесо року</span>
+</div>
+</a>
+</article>
+<article class="blog-card">
+<a class="blog-card__link" href="yule.html">
+<div class="blog-card__media">
+<img class="blog-card__img" src="@img/blog/wheelOfYears/yule.jpg" alt="Колесо року: вісім свят" loading="lazy" />
+</div>
+<div class="blog-card__body">
+<div class="blog-card__meta"><time>05 грудня 2026</time><span>·</span><span>6 хв читання</span></div>
+<h2 class="blog-card__title">Йоль: найдовша ніч і повернення сонця</h2>
+<p class="blog-card__text">Зимове сонцестояння — головне свято півночі. Традиції, символи і ритуал.</p>
+<span class="blog-card__tag">Свята</span>
+</div>
+</a>
+</article>
+<article class="blog-card">
+<a class="blog-card__link" href="blog/imbolc.html">
+<div class="blog-card__media">
+<img class="blog-card__img" src="@img/blog/wheelOfYears/imbolc.jpg" alt="Колесо року: вісім свят" loading="lazy" />
+</div>
+<div class="blog-card__body">
+<div class="blog-card__meta"><time>05 грудня 2026</time><span>·</span><span>5 хв читання</span></div>
+<h2 class="blog-card__title">Імболк: перше пробудження землі</h2>
+<p class="blog-card__text">Свято очищення й нових намірів, коли зима ще тримає, але світла вже більше.</p>
+<span class="blog-card__tag">Свята</span>
+</div>
+</a>
+</article>
+<article class="blog-card">
+<a class="blog-card__link" href="blog/ostara.html">
+<div class="blog-card__media">
+<img class="blog-card__img" src="@img/blog/wheelOfYears/ostara.jpg" alt="Колесо року: вісім свят" loading="lazy" />
+</div>
+<div class="blog-card__body">
+<div class="blog-card__meta"><time>05 грудня 2026</time><span>·</span><span>5 хв читання</span></div>
+<h2 class="blog-card__title">Остара: рівновага дня і ночі</h2>
+<p class="blog-card__text">Весняне рівнодення — час сіяти задуми і відкривати нові шляхи.</p>
+<span class="blog-card__tag">Свята</span>
+</div>
+</a>
+</article>
+<article class="blog-card">
+<a class="blog-card__link" href="blog/beltane.html">
+<div class="blog-card__media">
+<img class="blog-card__img" src="@img/blog/wheelOfYears/beltane.jpg" alt="Колесо року: вісім свят" loading="lazy" />>
+</div>
+<div class="blog-card__body">
+<div class="blog-card__meta"><time>05 грудня 2026</time><span>·</span><span>5 хв читання</span></div>
+<h2 class="blog-card__title">Бельтайн: вогонь, родючість і життя</h2>
+<p class="blog-card__text">Свято розквіту, сили та союзів — коли природа в повному русі.</p>
+<span class="blog-card__tag">Свята</span>
+</div>
+</a>
+</article>
+<article class="blog-card">
+<a class="blog-card__link" href="blog/litha.html">
+<div class="blog-card__media">
+<img class="blog-card__img" src="@img/blog/wheelOfYears/litha.jpg" alt="Колесо року: вісім свят" loading="lazy" />
+</div>
+<div class="blog-card__body">
+<div class="blog-card__meta"><time>05 грудня 2026</time><span>·</span><span>5 хв читання</span></div>
+<h2 class="blog-card__title">Літа: сонце в зеніті</h2>
+<p class="blog-card__text">Літнє сонцестояння — найдовший день і пік сили року.</p>
+<span class="blog-card__tag">Свята</span>
+</div>
+</a>
+</article>
+<article class="blog-card">
+<a class="blog-card__link" href="blog/lammas.html">
+<div class="blog-card__media">
+<img class="blog-card__img" src="@img/blog/wheelOfYears/lammas.jpg" alt="Колесо року: вісім свят" loading="lazy" />
+</div>
+<div class="blog-card__body">
+<div class="blog-card__meta"><time>05 грудня 2026</time><span>·</span><span>5 хв читання</span></div>
+<h2 class="blog-card__title">Ламмас: перший хліб нового врожаю</h2>
+<p class="blog-card__text">Свято першого збору — час дякувати за плоди праці й підбивати перші підсумки.</p>
+<span class="blog-card__tag">Свята</span>
+</div>
+</a>
+</article>
+<article class="blog-card">
+<a class="blog-card__link" href="blog/mabon.html">
+<div class="blog-card__media">
+<img class="blog-card__img" src="@img/blog/wheelOfYears/mabon.jpg" alt="Колесо року: вісім свят" loading="lazy" />
+</div>
+<div class="blog-card__body">
+<div class="blog-card__meta"><time>05 грудня 2026</time><span>·</span><span>5 хв читання</span></div>
+<h2 class="blog-card__title">Мабон: друга рівновага року</h2>
+<p class="blog-card__text">Осіннє рівнодення — свято вдячності, повних засіків і підготовки до темної половини року.</p>
+<span class="blog-card__tag">Свята</span>
+</div>
+</a>
+</article>
+<article class="blog-card">
+<a class="blog-card__link" href="blog/samhain.html">
+<div class="blog-card__media">
+<img class="blog-card__img" src="@img/blog/wheelOfYears/samhain.jpg" alt="Колесо року: вісім свят" loading="lazy" />
+</div>
+<div class="blog-card__body">
+<div class="blog-card__meta"><time>05 грудня 2026</time><span>·</span><span>5 хв читання</span></div>
+<h2 class="blog-card__title">Самайн: межа між світами</h2>
+<p class="blog-card__text">Час шанування предків, коли завіса між світами стає найтоншою, а рік завершує свій цикл.</p>
+<span class="blog-card__tag">Свята</span>
+</div>
+</a>
+</article>
+</div>
+</div>
+</section>
+-->
+			</main>
+			<!-- ================= КОНТАКТ ================= -->
+			<section data-fls-contacts="" class="contact" id="contacts">
+				<div class="contact__runes" aria-hidden="true">
+					<span style="--x: 6%; --d: 22s; --delay: 0s; --s: 14px">ᚨ</span>
+					<span style="--x: 14%; --d: 28s; --delay: -6s; --s: 18px">ᚠ</span>
+					<span style="--x: 24%; --d: 25s; --delay: -14s; --s: 12px">ᛉ</span>
+					<span style="--x: 33%; --d: 30s; --delay: -3s; --s: 16px">ᚱ</span>
+					<span style="--x: 45%; --d: 33s; --delay: -24s; --s: 11px">ᚹ</span>
+					<span style="--x: 63%; --d: 27s; --delay: -9s; --s: 20px">ᛟ</span>
+					<span style="--x: 72%; --d: 24s; --delay: -17s; --s: 13px">ᚲ</span>
+					<span style="--x: 81%; --d: 29s; --delay: -4s; --s: 17px">ᛏ</span>
+					<span style="--x: 90%; --d: 26s; --delay: -12s; --s: 15px">ᛒ</span>
+					<span style="--x: 96%; --d: 31s; --delay: -20s; --s: 12px">ᛃ</span>
+				</div>
+				<div class="contact__container">
+					<h2 class="contact__title">
+						Є питання?
+						<em>Напишіть мені</em>
+					</h2>
+					<p class="contact__text">
+						Розкажіть, з чим прийшли, — підкажу, який формат підійде саме вам. Перше повідомлення ні до чого не зобов’язує.
+					</p>
+					<a href="https://t.me/pro_runes_samuraii" class="btn btn--primary contact__btn" target="_blank" rel="noopener">
+						<svg class="contact__icon" viewbox="0 0 24 24" aria-hidden="true">
+							<path d="M21.4 3.6 2.9 10.8c-1.3.5-1.2 1.2-.2 1.5l4.7 1.5 1.8 5.6c.2.6.4.8.9.8.4 0 .6-.2.9-.4l2.3-2.2 4.7 3.5c.9.5 1.5.2 1.7-.8l3.1-14.6c.3-1.3-.5-1.9-1.4-1.5ZM9.6 13.9l8.6-5.4c.4-.3.8-.1.5.2l-7.3 6.6-.3 3.1-1.5-4.5Z"></path>
+						</svg>
+						Написати в Telegram
+					</a>
+					<a href="https://t.me/pro_runes_samuraii" class="contact__handle" target="_blank" rel="noopener">@pro_runes_samuraii</a>
+				</div>
+			</section>
+			<footer data-fls-footer="" class="footer">
+				<div class="footer__container">
+					<div class="footer__top">
+						<div class="footer__brand">
+							<a href="#top" class="footer__logo">✦ pro.runes ✦</a>
+							<p class="footer__tagline">
+								Рунічна магія північної традиції — ритуали, розклади та практики, перевірені на собі.
+							</p>
+						</div>
+						<div class="footer__col">
+							<div class="footer__title">Документи</div>
+							<a href="#" class="footer__link">Договір публічної оферти</a>
+							<a href="#" class="footer__link">Гарантія повернення та правила</a>
+							<a href="#" class="footer__link">Політика конфіденційності</a>
+						</div>
+						<div class="footer__col footer__col--right">
+							<div class="footer__title">Контакти</div>
+							<a href="mailto:safr1404@gmail.com" class="footer__link">safr1404@gmail.com</a>
+							<a href="https://t.me/pro_runes_samuraii" class="footer__link" target="_blank" rel="noopener">Telegram</a>
+							<a href="https://instagram.com/pro.runes" class="footer__link" target="_blank" rel="noopener">Instagram</a>
+						</div>
+					</div>
+					<div class="footer__bottom">
+						<span>© 2026 pro.runes. Усі права захищені.</span>
+						<a href="#top" class="footer__up">↑ На початок</a>
+					</div>
+				</div>
+			</footer>
+		</div>
+	</body>
+</html>
